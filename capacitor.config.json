@@ -1,0 +1,9 @@
+{
+  "appId": "com.aknc.papazkacti",
+  "appName": "Papaz Kaçtı",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#0b1a14" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 0 }
+  }
+}
